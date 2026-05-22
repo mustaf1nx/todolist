@@ -1,0 +1,72 @@
+[
+  {
+    "title": "проверка",
+    "priority": 1,
+    "done": false,
+    "tags": [
+      "bbb",
+      "aaa"
+    ]
+  },
+  {
+    "title": "1",
+    "priority": 1,
+    "done": true,
+    "tags": [
+      "adgds",
+      "afs"
+    ]
+  },
+  {
+    "title": "241",
+    "priority": 1,
+    "done": false,
+    "tags": [
+      "4"
+    ]
+  },
+  {
+    "title": "йцук",
+    "priority": 1,
+    "done": false,
+    "tags": [
+      "1"
+    ]
+  },
+  {
+    "title": "фыв",
+    "priority": 3,
+    "done": false,
+    "tags": [],
+    "type": "DeadlineTask",
+    "deadline": "20.05.2026"
+  },
+  {
+    "title": "qweq",
+    "priority": 2,
+    "done": false,
+    "tags": []
+  },
+  {
+    "title": "йцуке",
+    "priority": 1,
+    "done": false,
+    "tags": []
+  },
+  {
+    "title": "ывмыаиу",
+    "priority": 3,
+    "done": false,
+    "tags": [],
+    "type": "DeadlineTask",
+    "deadline": "20.05.2323"
+  },
+  {
+    "title": "екпкуу",
+    "priority": 2,
+    "done": true,
+    "tags": [],
+    "type": "RecurringTask",
+    "period": "daily"
+  }
+]

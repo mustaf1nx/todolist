@@ -1,0 +1,10 @@
+title,priority,done,tags,type
+проверка,1,False,"bbb, aaa",Task
+1,1,True,"adgds, afs",Task
+241,1,False,4,Task
+йцук,1,False,1,Task
+фыв,3,False,,DeadlineTask
+qweq,2,False,,Task
+йцуке,1,False,,Task
+ывмыаиу,3,False,,DeadlineTask
+екпкуу,2,True,,RecurringTask
